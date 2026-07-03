@@ -1,4 +1,5 @@
 var builder = WebApplication.CreateBuilder(args);
+int unused = 42;
 
 // Add services to the container.
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
